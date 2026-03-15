@@ -1,0 +1,32 @@
+# Output
+output/*/out/
+output/*/node_modules/
+output/*/.remotion/
+
+# Node
+node_modules/
+*.tsbuildinfo
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# API Keys
+**/credentials*.json
+**/api-key*.txt
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary
+*.tmp
+*.temp
